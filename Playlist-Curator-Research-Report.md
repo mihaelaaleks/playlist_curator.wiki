@@ -1,9 +1,7 @@
 ### Summary
-Include a summary that provides a brief overview of the problem, method, results, and conclusion.
+TBD
 
 ### Introduction
-Introduce the context and background and describe the problem, question, or challenge.
-
 The project aims to address how users can curate playlists for themselves while minimizing the influence of Spotify's machine learning algorithms on their music experience. It investigates the attributes Spotify assigns to tracks, albums, and artists within playlists, visualizing them into meaningful statistics for users. The project further seeks to develop a recommendation engine based on these statistics and attributes to assist users in playlist curation.
 
 The goal of the of the project is to answer the following question:
@@ -16,16 +14,11 @@ The goal for this semester is to officially make an initial release of the proje
 
 
 ### Methodology
-Explain the approach and methods used to solve the problem/question/challenge.
-
 This project will utilize HBO ICT research methods related to software and UX design and realisation. 
 
 
 ### Results
-Present the results obtained from your approach. This is the most extensive part of your report.
-
 A personal and professional goal for this project is to adhere to open-source practices, this aligns with several HBO ICT research methods: 
-
 
 * Structure the repository with a README, license file, contribution guidelines, code of conduct, and issue templates.
 * Use pull requests for code reviews before merging to main. This relates to the [code review method](https://ictresearchmethods.nl/workshop/code-review/).
@@ -35,15 +28,10 @@ A personal and professional goal for this project is to adhere to open-source pr
 
 
 ### Insights or Conclusion
-Discuss the quality of the results and how you validated them. Draw conclusions based on your findings.
-
 TBD
 
 ### Recommendations
-Outline the next steps to be taken based on your results.
-
 TBD
 
 ### Sources
-
 TBD
